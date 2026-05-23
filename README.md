@@ -1,16 +1,13 @@
-## Hi there 👋
+## Charishma Tamarana | SAP ABAP Developer | AI-Augmented ERP
 
-<!--
-**Charishma-Tamarana-cpu/Charishma-Tamarana-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+5+ years building enterprise SAP technical solutions for Fortune 500 clients 
+including Procter & Gamble, Stellantis, and FIAT across S/4HANA and ECC environments.
 
-Here are some ideas to get you started:
+MS in Applied Data Intelligence, SJSU (Dec 2025) — bringing LLM integration, 
+RAG pipelines, and GenAI capabilities into modern SAP BTP and S/4HANA development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**SAP Core:** ABAP OOP | CDS Views | AMDP | RAP | OData V2/V4 | IDocs/ALE | Fiori Backend
+
+**AI & Data:** Python | LLM Integration | RAG | LangChain | ML | Big Data Pipelines
+
+Currently deepening RAP and SAP BTP extensibility skills to stay aligned with SAP clean core direction.
