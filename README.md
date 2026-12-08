@@ -1,13 +1,14 @@
-## Charishma Tamarana | SAP ABAP Developer | AI-Augmented ERP
+# Hi, I'm Charishma 👋
 
-5+ years building enterprise SAP technical solutions for Fortune 500 clients 
-including Procter & Gamble, Stellantis, and FIAT across S/4HANA and ECC environments.
+Aspiring product manager for AI and data products. I find the real problem, build what solves it, and measure whether it works.
 
-MS in Applied Data Intelligence, SJSU (Dec 2025) - bringing LLM integration, 
-RAG pipelines, and GenAI capabilities into modern SAP BTP and S/4HANA development.
+**Product experience**
+- **Enterprise software, 5+ years (Accenture, LTIMindtree):** Turned business users' needs into user stories and shipped features to launch for global clients. Led KPI standardization across 12 systems (25% faster reconciliation). ACE Award.
+- **Data products (Sourcewise):** Dashboards that helped leadership shift 20% of budget to higher-impact programs.
+- **AI product (Taproot Foundation, pro bono):** Discovered why a nonprofit's data couldn't support decisions, then delivered an AI toolkit staff use for reports and forecasts.
 
-**SAP Core:** ABAP OOP | CDS Views | AMDP | RAP | OData V2/V4 | IDocs/ALE | Fiori Backend
+**Education:** MS in Applied Data Intelligence (GenAI), San Jose State University
 
-**AI & Data:** Python | LLM Integration | RAG | LangChain | ML | Big Data Pipelines
+**Focus:** Technical, AI and data product management · discovery · metrics · LLM evaluation · human-in-the-loop design
 
-Currently deepening RAP and SAP BTP extensibility skills to stay aligned with SAP clean core direction.
+📫 Reach me: charishmatamarana@gmail.com
